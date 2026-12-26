@@ -1,0 +1,33 @@
+:root{--font:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7ee;color:#1f3021;font:16px/1.7 var(--font);word-break:keep-all}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:16px 5vw;background:#213d27}
+header a{color:#fff;text-decoration:none}
+.logo{font:700 1.4rem var(--font)}
+nav{display:flex;flex-wrap:wrap;gap:20px}
+nav a[aria-current]{border-bottom:2px solid #cfe3a8}
+.hero{min-height:85vh;display:grid;place-items:center;text-align:center;background:url(images/hero.png) center/cover}
+.hero h1{font:700 clamp(3.2rem,12vw,7rem)/1.1 var(--font);margin:0;color:#fff;text-shadow:0 3px 18px #142a18}
+.hero p{color:#fff;font-size:1.2rem;text-shadow:0 2px 10px #142a18}
+.wrap{max-width:900px;margin:auto;padding:40px 20px;min-height:75vh}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+figure{margin:0}
+.photo{aspect-ratio:4/3;display:grid;place-items:center;text-align:center;padding:8px;background:#dfe8d2;border-radius:10px;overflow:hidden;font-size:.85rem}
+.photo:has(img){padding:0}
+.photo img{width:100%;height:100%;object-fit:cover}
+.btn{display:inline-block;padding:11px 28px;border:0;border-radius:99px;background:#2f5d37;color:#fff;font:inherit;text-decoration:none;cursor:pointer}
+.search{display:flex;flex-wrap:wrap;gap:16px;align-items:end}
+input{display:block;padding:9px;font:inherit}
+ul{list-style:none;padding:0}
+li{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #cdd9bd}
+.free{color:#2f6b3a}.full{color:#a63a2a}
+.note{font-size:.9rem;color:#566150}
+dt{font-weight:700;margin-top:16px}dd{margin:0}
+footer{text-align:center;padding:20px;font-size:.85rem}
+header{position:sticky;top:0;z-index:2;align-items:center}
+.book{background:#cfe3a8;color:#1f3021!important;padding:6px 20px}
+.hero{transition:background-image .8s}
+.short{min-height:0}
+.dots button{width:12px;height:12px;margin:0 5px;padding:0;border:2px solid #fff;border-radius:50%;background:transparent;cursor:pointer}
+.dots button[aria-pressed=true]{background:#fff}
+article h3{margin:10px 0 0}article p{margin:0}article a{color:#2f5d37;font-weight:700}
